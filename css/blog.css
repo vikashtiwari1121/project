@@ -1,0 +1,54 @@
+*{
+    margin:0;
+    padding:0;  
+    box-sizing:border-box;
+}
+.weblogo{
+    width:180px;
+
+}
+.a{
+    margin-left:700px;
+}
+#navbarNav a{
+    color: #333; 
+    text-decoration: none;
+    font-family: sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    padding: 5px 25px
+}
+.wrap{
+    height:70px;
+    width:100%;
+}
+@media (max-width: 768px) {
+    .weblogo {
+        width: 150px;
+    }
+    .a {
+        margin-left: 0;
+    }
+}
+#navbarNav a:hover{
+    background-color: orange;
+}   
+.Blog-heading{
+        font-family:sans-serif;
+        font-weight: 600;
+        font-style: normal;
+        text-transform: uppercase;
+        font-size: 34px;
+        color:rgb(8, 163, 54);
+}
+.card-img-top{
+    width: 100%;
+    height: 250px;
+}
+@media(max-width: 768px) {
+    .Blog-heading {
+        font-size: 28px;
+        text-align: center;
+    }
+}   

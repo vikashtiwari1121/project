@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding:0;  
+    box-sizing:border-box;
+}
+.weblogo{
+    width:180px;
+
+}
+.wrap{
+    height:120px;
+    width:100%;
+}
+.a{
+    margin-left:700px;
+}
+#navbarNav a{
+    color: #333; 
+    text-decoration: none;
+    font-family: sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    padding: 5px 25px;
+}
+@media (max-width: 768px) {
+
+ .hero-image {
+    width:350px;
+}
+}
+@media (max-width: 768px) {
+    .weblogo {
+        width: 150px;
+    }
+    .a {
+        margin-left: 0;
+    }
+}
+#navbarNav a:hover{
+    background-color: orange;
+}   
